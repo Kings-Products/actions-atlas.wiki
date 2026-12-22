@@ -57,10 +57,10 @@ jobs:
         with:
           fetch-depth: 0
           persist-credentials: false
-      - uses: Kings-Products/actions-atlas/actions/flow-comment@<commit-sha>
+      - uses: Kings-Products/actions-atlas/actions/flow-comment@0.1.0
 ```
 
-The action has no tag yet: pin it by commit SHA until the first release.
+Pin a release tag, or the commit SHA of a release when your repository requires it.
 
 The engine is installed from the action's own checkout, so the action and the engine are always the
 same version. Your job's Python and `PATH` are not changed.

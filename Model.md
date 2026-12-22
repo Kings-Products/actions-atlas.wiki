@@ -1,7 +1,7 @@
 # JSON model
 
-What [`inspect`](CLI#inspect) prints and what the site is built from. There is no release yet, so
-the format may still change.
+What [`inspect`](CLI#inspect) prints and what the site is built from. The project is on 0.x, so
+the format may change between minor versions.
 
 | Key | Content |
 |---|---|
