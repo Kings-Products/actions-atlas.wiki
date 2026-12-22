@@ -1,0 +1,1 @@
+These pages are the source of the documentation site. Read it at https://kings-products.github.io/actions-atlas/
