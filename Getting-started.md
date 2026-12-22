@@ -5,16 +5,15 @@
 | Requirement | Version |
 |---|---|
 | Python | 3.11 or newer |
-| git | Needed to install, and for the repository name, version, links and `flow` |
+| git | For the repository name, version, links and `flow` |
 
 ```bash
 python3 -m venv .venv && . .venv/bin/activate
-pip install git+https://github.com/Kings-Products/actions-atlas
+pip install actions-atlas
 actions-atlas --version
 ```
 
-PyYAML and Jinja2 are installed with the package. Actions Atlas has no release yet and is not on
-PyPI, so it is installed from git.
+PyYAML and Jinja2 are installed with the package.
 
 ## Build a site
 
@@ -64,7 +63,7 @@ jobs:
       - uses: actions/setup-python@v7
         with:
           python-version: '3.13'
-      - run: pip install git+https://github.com/Kings-Products/actions-atlas
+      - run: pip install actions-atlas
       - run: actions-atlas build . -o site --ref "$REF"
         env:
           REF: ${{ github.event.repository.default_branch }}
